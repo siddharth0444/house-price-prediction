@@ -63,11 +63,7 @@ house-price-prediction/
 ├── house_price_prediction.ipynb  ← Full analysis notebook
 ├── app.py                        ← Streamlit web app
 ├── requirements.txt              ← Dependencies
-├── model/
-│   ├── house_price_model.pkl     ← Saved Random Forest model
-│   └── scaler.pkl                ← Saved StandardScaler
 └── plots/
-    ├── 01_price_distribution.png
     ├── 02_correlation_heatmap.png
     ├── 03_income_vs_price.png
     ├── 04_geo_distribution.png
@@ -75,6 +71,8 @@ house-price-prediction/
     ├── 06_actual_vs_predicted.png
     └── 07_feature_importance.png
 ```
+
+Running the notebook also creates `model/`, with the trained model the app loads. It isn't in the repo, so run the notebook before the app.
 
 ---
 
