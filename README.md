@@ -3,12 +3,12 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red?style=flat&logo=streamlit)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat)
 
-> Predict California housing prices using machine learning. Built an end-to-end pipeline from EDA to a live Streamlit web app.
+> Predict California housing prices using machine learning. Built an end-to-end pipeline from EDA to a Streamlit web app.
 
 ---
 
-## 🔗 Live Demo
-👉 **[Try the App Here](https://your-app-link.streamlit.app)** ← *(update after deploying)*
+## 🔗 Try the App
+The app isn't hosted online yet. It runs on your own machine in a few minutes: see [How to Run Locally](#-how-to-run-locally).
 
 ---
 
@@ -103,7 +103,6 @@ streamlit run app.py
 - **Visualization:** Matplotlib, Seaborn
 - **ML:** Scikit-learn
 - **Web App:** Streamlit
-- **Deployment:** Streamlit Cloud
 
 ---
 
