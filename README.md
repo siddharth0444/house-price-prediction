@@ -47,12 +47,12 @@ Given features of a California housing block group (income, age, location, etc.)
 
 | Model | R² Score | RMSE | MAE |
 |---|---|---|---|
-| **Random Forest** ✅ | **~0.805** | **~$53,000** | **~$37,000** |
-| Gradient Boosting | ~0.777 | ~$57,000 | ~$41,000 |
-| Decision Tree | ~0.622 | ~$75,000 | ~$50,000 |
-| Linear Regression | ~0.576 | ~$80,000 | ~$58,000 |
+| **Random Forest** ✅ | **0.805** | **$50,569** | **$32,760** |
+| Gradient Boosting | 0.776 | $54,222 | $37,164 |
+| Decision Tree | 0.619 | $70,690 | $45,576 |
+| Linear Regression | 0.576 | $74,558 | $53,320 |
 
-> ✅ **Best Model: Random Forest** — explains ~80.5% of variance in house prices
+> ✅ **Best Model: Random Forest** — explains 80.5% of the variance in house prices, on 4,128 blocks held out for testing
 
 ---
 
